@@ -1,0 +1,48 @@
+{
+  "title": "Priya Nair — Uploaded Synthetic Wealth Case",
+  "autonomyMode": "HUMAN_REVIEW_ON_EXCEPTION",
+  "payload": {
+    "customerProfile": {
+      "fullName": "Priya Nair",
+      "dateOfBirth": "1988-07-22",
+      "nationality": "India",
+      "email": "priya.nair.synthetic@example.test",
+      "phone": "+91-98000-11223",
+      "accountType": "WEALTH_MANAGEMENT"
+    },
+    "identityDetails": {
+      "documentType": "PASSPORT",
+      "documentNumber": "SYN-IN-883412",
+      "issuingCountry": "India",
+      "expiryDate": "2032-03-10",
+      "nameOnDocument": "Priya Nair",
+      "verifiedFlag": true
+    },
+    "addressDetails": {
+      "street": "45 Indiranagar Synthetic Rd",
+      "city": "Bengaluru",
+      "postalCode": "560038",
+      "country": "India",
+      "proofType": "Utility Bill",
+      "proofDate": "2026-11-18"
+    },
+    "employmentInfo": {
+      "status": "EMPLOYED",
+      "employerOrCompanyName": "Horizon Analytics Pvt Ltd",
+      "roleOrIndustry": "VP Engineering",
+      "annualIncomeUsd": 180000,
+      "sourceOfFunds": "Executive salary and RSUs"
+    },
+    "supportingDocuments": [
+      { "type": "Passport", "status": "SUBMITTED", "reference": "DOC-501" },
+      { "type": "Proof of Address", "status": "SUBMITTED", "reference": "DOC-502" }
+    ],
+    "riskIndicators": {
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "highRiskJurisdiction": false,
+      "adverseMedia": false,
+      "expectedMonthlyVolumeUsd": 8000
+    }
+  }
+}
